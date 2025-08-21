@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical Test 1</title>
+</head>
+<body>
+    <h1> Shop Now! </h1>
+    <p> Get ready to start the school year strong with the essentials that will help you shine every day! 
+        <br> From notebooks and pens that keep your ideas flowing, to textbooks that guide your learning, 
+        <br> and even water bottles and hygiene kits to keep you healthy and confident—having the right supplies sets you up for success. 
+        <br> Equip yourself not just with tools, but with the confidence and motivation to face every challenge—because when you’re prepared, 
+        <br> nothing can stop you from achieving your best! </p>
+    <hr>
+    <h2> Buy Your School Supplies Now! </h2>
+        <h3> 
+        <B> Tumbler for Only </B> 
+        <img src="Web_PNG_Square-The_Quencher_ProTour_Flip_Straw_Tumbler_40OZ_-_Pomelo_-_Front.webp" alt="Tumbler" width="100" height="200">
+        <p> <U> Php 750.00 </U> </p>
+        <p> <I> Click Here ↓</I> </p>
+        <a href="https://www.stanley1913.com/collections/tumblers"> Stanley Tumblers </a> 
+        </h3>
+    <hr> 
+        <h3> 
+        <B> Portable Fan! for Only </B>
+        <img src="Fan.webp" alt="Portable Fan" width="100" height="200">
+        <p> <U> Php 350.00 </U> </p>
+        <p> <I> Click Here ↓</I> </p>
+        <a href="https://asahiappliances.com/product-category/fans/desk-fan/"> Portable Fans </a> 
+        </h3>
+    <hr>
+        <p> Be ready to shine in every class—get the right school supplies today and stay <B> organized </B>, <b> confident</b>, and <b> prepared for success!</b> </p> 
+</html>
